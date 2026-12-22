@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Koreanisches Ballonspiel für Anfänger: Lerne einfache Wörter spielerisch.">
+<title>Koreanisch – Ballonspiel</title>
+<style>
+:root{--text:#244b60;--muted:#527183;--blue:#286586;--cream:#fbf8ee;--border:#d3e0e6;--good:#24674f;--bad:#9b4c39}
+*{box-sizing:border-box}html{min-height:100%;background:var(--cream)}body{margin:0;font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif;color:var(--text)}button{font:inherit;cursor:pointer;touch-action:manipulation;color:inherit}button:focus-visible{outline:3px solid #1d6e9b;outline-offset:5px}button:disabled{cursor:default}main{max-width:950px;margin:auto;padding:20px 23px 36px}header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--border)}.brand{display:flex;gap:10px;align-items:center;font-weight:800;letter-spacing:-.5px}.logo{display:grid;place-items:center;width:43px;height:43px;background:#d9edf8;border-radius:14px;color:var(--blue);font-size:23px}.top-actions{display:flex;align-items:center;gap:8px}.quiet{color:var(--muted);font-size:13px}.tag{font-weight:700;font-size:12px;padding:6px 10px;background:#e7eff1;border-radius:99px;white-space:nowrap}.hero{position:relative;overflow:hidden;margin-top:24px;border-radius:25px;border:1px solid #d6e5ed;min-height:340px;background:linear-gradient(135deg,#e8f4fc,#c6e4f5);display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:10px;padding:38px}.hero-copy{position:relative;z-index:2}.eyebrow{color:#3e7795;font-weight:750;font-size:13px;letter-spacing:.3px;margin-bottom:10px}h1,h2,p{margin:0}h1{font-size:clamp(31px,5vw,48px);line-height:1.1;letter-spacing:-1.5px}h2{font-size:23px;letter-spacing:-.4px}.hero p{color:#46697e;margin-top:13px;max-width:440px}.hero-art{height:260px;position:relative;display:flex;justify-content:center;align-items:center;gap:8px;perspective:500px}.mini-balloon{position:absolute;width:100px;height:119px;border-radius:51% 51% 48% 48%;background:radial-gradient(ellipse at 30% 22%,#fff9 0 6%,transparent 24%),linear-gradient(145deg,#a6d8f0,#6caaca);box-shadow:inset -10px -12px 28px #356c8f16,0 13px 28px #3180aa1a;display:grid;place-items:center;font-size:22px;font-weight:800;color:#234659}.mini-balloon:after,.shape:after{content:"";position:absolute;bottom:-8px;left:calc(50% - 7px);border-left:7px solid transparent;border-right:7px solid transparent;border-bottom:9px solid var(--knot,#76b7d4);filter:drop-shadow(0 1px 1px #59707b30)}.mini-balloon:before,.shape:before{content:"";position:absolute;top:calc(100% + 9px);left:50%;width:1px;height:31px;background:#7c9298;transform:rotate(8deg);transform-origin:top}.mini-balloon:nth-child(1){left:5%;top:55px;transform:rotate(-13deg);--knot:#78b4d2}.mini-balloon:nth-child(2){left:37%;top:12px;transform:rotate(5deg);background:radial-gradient(ellipse at 30% 22%,#fff9 0 6%,transparent 24%),linear-gradient(145deg,#ffdbce,#eba792);--knot:#e7a38c}.mini-balloon:nth-child(3){right:0;top:104px;transform:rotate(12deg);background:radial-gradient(ellipse at 30% 22%,#fff9 0 6%,transparent 24%),linear-gradient(145deg,#f9efb9,#e7da83);--knot:#dfd17f}.hero-actions,.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;align-items:center}.btn{border:0;border-radius:12px;min-height:48px;padding:12px 20px;font-weight:750}.primary{background:var(--blue);color:white}.primary:hover{background:#1f5572}.secondary{background:#eff3f2;border:1px solid var(--border);color:var(--text)}.secondary:hover{background:#e1ecef}.switch{display:inline-flex;gap:8px;align-items:center;font-size:14px;color:var(--muted);cursor:pointer}.switch input{width:18px;height:18px;accent-color:var(--blue);cursor:pointer}.details{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:15px}.detail{background:white;border:1px solid var(--border);border-radius:14px;padding:14px;text-align:center}.detail strong{display:block;font-size:23px;color:var(--blue);letter-spacing:-.6px}.detail span{font-size:13px;color:var(--muted)}.gametop{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:20px}.stat{font-size:14px;font-weight:750}.stat b{font-size:18px}.progress{height:8px;border-radius:20px;background:#e0e9eb;overflow:hidden;margin:11px 0 14px}.progress>span{display:block;height:100%;background:#609abc;transition:width .25s;border-radius:20px}.prompt{position:relative;z-index:2;max-width:620px;margin:auto;padding:17px 20px;text-align:center;border-radius:20px;background:#fffefb;border:1px solid #d8e5e9;box-shadow:0 4px 12px #315a6e12}.prompt p{font-size:14px;color:var(--muted)}.prompt h2{font-size:clamp(28px,4.2vw,40px);line-height:1.15;margin:5px 0 0;word-break:normal}.playfield{position:relative;margin-top:14px;min-height:350px;padding:42px 24px 55px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px;align-items:center;background:linear-gradient(#d8eef9 0%,#eaf6fc 69%,#e9f0d7 70%,#d9ebce 100%);border:1px solid #cce2eb;border-radius:26px;overflow:hidden;isolation:isolate}.cloud{position:absolute;z-index:-1;pointer-events:none;border-radius:60px;background:#fff8;filter:blur(.4px);width:130px;height:34px}.cloud:before,.cloud:after{content:"";position:absolute;background:inherit;border-radius:50%}.cloud:before{width:51px;height:55px;top:-24px;left:20px}.cloud:after{width:55px;height:47px;top:-14px;right:9px}.cloud.c1{top:45px;left:7%}.cloud.c2{top:85px;right:5%;transform:scale(1.3)}.cloud.c3{top:30px;left:50%;transform:scale(.7)}.hill{width:62%;height:110px;position:absolute;bottom:-52px;background:#a9cba7;z-index:-1;border-radius:50% 50% 0 0;opacity:.47}.hill.h1{left:-7%}.hill.h2{right:-3%;height:145px;background:#b3cf9f}.balloon{position:relative;appearance:none;background:transparent;border:0;padding:0;min-width:0;width:100%;display:flex;justify-content:center;align-items:center;height:202px;cursor:pointer;transform:translateZ(0);animation:bob 4.3s ease-in-out infinite;animation-delay:var(--delay);-webkit-tap-highlight-color:transparent}.balloon .shape{position:relative;width:min(100%,154px);height:179px;border-radius:49.5% 50.5% 47% 49%;display:grid;place-items:center;padding:13px 8px;box-shadow:inset -10px -18px 32px #45556317,0 9px 19px #24597616;background:radial-gradient(ellipse at 28% 21%,#fff9 0 7%,transparent 22%),linear-gradient(140deg,var(--light),var(--dark));border:1px solid #62768621;transition:transform .16s;transform-origin:50% 80%}.balloon .word{font-size:clamp(20px,2.5vw,30px);line-height:1.25;font-weight:800;color:#284658;word-break:keep-all;letter-spacing:-.5px;text-shadow:0 1px #fff7}.balloon:hover .shape{transform:scale(1.055)}.balloon:nth-of-type(odd){margin-top:-25px}.balloon:nth-of-type(even){margin-top:25px}.balloon[data-col="0"]{--light:#b7dff2;--dark:#8bc5df;--knot:#7db4d2;--delay:-.7s}.balloon[data-col="1"]{--light:#fbd7cb;--dark:#efab99;--knot:#e6a491;--delay:-2.2s}.balloon[data-col="2"]{--light:#feefbd;--dark:#e9d68b;--knot:#e1cf79;--delay:-1.2s}.balloon[data-col="3"]{--light:#d9e8c7;--dark:#b3d19a;--knot:#a7c68f;--delay:-3.4s}.balloon.gone{animation:none;pointer-events:none}.balloon.gone .shape{animation:pop .31s ease-out forwards}.balloon.gone .word{opacity:0}.balloon.gone:after{content:"";position:absolute;inset:20px 5px;border-radius:50%;border:3px dotted #fff;animation:spark .4s ease-out both}.calm .balloon{animation:none}.feedback{min-height:78px;display:flex;align-items:center;justify-content:center;text-align:center;padding:11px 15px;border:1px solid var(--border);border-radius:15px;background:#fff;margin-top:13px;color:var(--muted);font-weight:650;font-size:15px}.feedback.good,.feedback.bad{font-size:16px}.feedback.good{color:var(--good);background:#f0f7ef;border-color:#c8e0cc}.feedback.bad{color:var(--bad);background:#fff3e8;border-color:#ead0bd}.bottomline{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px}.result{background:#fff;border:1px solid var(--border);border-radius:24px;padding:30px;margin-top:24px}.result h1{margin:10px 0}.result .score{font-size:54px;line-height:1.2;letter-spacing:-3px;font-weight:800;color:var(--blue)}.result .review{margin:25px 0 10px}.review-list{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}.review-item{padding:12px;background:#f4f8fa;border-radius:10px}.review-item b{display:block;font-size:20px}.review-item small{color:var(--muted)}.footer{color:var(--muted);font-size:13px;text-align:center;margin-top:21px}.sr{position:absolute;width:1px;height:1px;clip:rect(0,0,0,0);overflow:hidden}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-13px) rotate(2deg)}}@keyframes pop{0%{transform:scale(1);opacity:1}40%{transform:scale(1.15);opacity:.8}100%{transform:scale(.08);opacity:0}}@keyframes spark{0%{transform:scale(.45);opacity:1}100%{transform:scale(1.5);opacity:0}}
+@media(max-width:680px){main{padding:14px 13px 25px}.brand{font-size:15px}.tag{font-size:11px}.logo{width:38px;height:38px}.hero{grid-template-columns:1fr;padding:25px 22px 12px;margin-top:17px;gap:5px}.hero-art{height:165px;max-width:330px;width:100%;margin:auto}.mini-balloon{width:75px;height:89px;font-size:17px}.mini-balloon:nth-child(1){top:30px;left:12%}.mini-balloon:nth-child(2){top:0%;left:41%}.mini-balloon:nth-child(3){top:49px;right:5%}.details{gap:6px}.detail{padding:11px 4px}.detail strong{font-size:20px}.detail span{font-size:11px}.gametop{padding-top:16px}.stat{font-size:12px}.stat b{font-size:16px}.prompt{padding:12px}.prompt h2{font-size:30px}.playfield{grid-template-columns:repeat(2,minmax(0,1fr));min-height:323px;padding:12px 15px 23px;gap:8px 12px;margin-top:10px}.balloon{height:147px}.balloon .shape{width:min(100%,124px);height:128px}.balloon .word{font-size:24px}.balloon:nth-of-type(odd),.balloon:nth-of-type(even){margin-top:0}.shape:before{height:17px}.cloud{opacity:.7}.feedback{min-height:58px;padding:9px 10px;margin-top:10px;font-size:14px}.bottomline .btn{font-size:13px;min-height:40px;padding:8px 14px}.result{padding:22px}.review-list{grid-template-columns:1fr}.switch{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition:none!important}}
+</style>
+</head>
+<body><main><header><div class="brand"><span class="logo" lang="ko">한</span>Koreanisch · Ballonspiel</div><div class="top-actions"><span class="tag">Anfänger · A1</span></div></header><div id="app"></div><p class="footer">Koreanisch lernen · Wortschatz spielerisch üben</p></main>
+<script>
+'use strict';
+const raw=`나|ich (informell)|Person
+저|ich (höflich)|Person
+친구|Freund/in|Person
+학생|Schüler/in|Person
+선생님|Lehrer/in|Person
+사람|Mensch|Person
+아이|Kind|Person
+여자|Frau|Person
+남자|Mann|Person
+가족|Familie|Familie
+엄마|Mama|Familie
+아빠|Papa|Familie
+동생|jüngeres Geschwister|Familie
+할머니|Grossmutter|Familie
+할아버지|Grossvater|Familie
+학교|Schule|Schule
+교실|Klassenzimmer|Schule
+책|Buch|Schule
+공책|Heft|Schule
+연필|Bleistift|Schule
+지우개|Radiergummi|Schule
+가방|Tasche|Schule
+책상|Schreibtisch|Schule
+의자|Stuhl|Schule
+칠판|Tafel|Schule
+가위|Schere|Schule
+필통|Etui|Schule
+숙제|Hausaufgaben|Schule
+시험|Prüfung|Schule
+집|Haus|Zuhause
+방|Zimmer|Zuhause
+문|Tür|Zuhause
+창문|Fenster|Zuhause
+침대|Bett|Zuhause
+화장실|Toilette|Zuhause
+부엌|Küche|Zuhause
+시계|Uhr|Zuhause
+열쇠|Schlüssel|Zuhause
+수건|Handtuch|Zuhause
+비누|Seife|Zuhause
+물|Wasser|Essen
+밥|gekochter Reis|Essen
+빵|Brot|Essen
+우유|Milch|Essen
+사과|Apfel|Essen
+바나나|Banane|Essen
+포도|Trauben|Essen
+고기|Fleisch|Essen
+달걀|Ei|Essen
+김치|Kimchi|Essen
+국|Suppe|Essen
+과자|Knabbergebäck|Essen
+주스|Saft|Essen
+커피|Kaffee|Essen
+차|Tee|Essen
+치즈|Käse|Essen
+모자|Mütze|Kleidung
+바지|Hose|Kleidung
+치마|Rock|Kleidung
+셔츠|Hemd|Kleidung
+코트|Mantel|Kleidung
+양말|Socken|Kleidung
+신발|Schuhe|Kleidung
+안경|Brille|Kleidung
+우산|Regenschirm|Alltag
+버스|Bus|Verkehr
+기차|Zug|Verkehr
+역|Bahnhof|Verkehr
+길|Weg|Verkehr
+자전거|Fahrrad|Verkehr
+자동차|Auto|Verkehr
+공원|Park|Orte
+병원|Spital|Orte
+은행|Bank (Geldinstitut)|Orte
+가게|Laden|Orte
+도서관|Bibliothek|Orte
+오늘|heute|Zeit
+어제|gestern|Zeit
+내일|morgen|Zeit
+아침|Morgen (Tageszeit)|Zeit
+점심|Mittag|Zeit
+저녁|Abend|Zeit
+시간|Zeit|Zeit
+지금|jetzt|Zeit
+가다|gehen|Verben
+오다|kommen|Verben
+먹다|essen|Verben
+마시다|trinken|Verben
+자다|schlafen|Verben
+읽다|lesen|Verben
+쓰다|schreiben|Verben
+사다|kaufen|Verben
+보다|sehen|Verben
+듣다|hören|Verben
+공부하다|lernen|Verben
+일하다|arbeiten|Verben
+만나다|treffen|Verben
+쉬다|sich ausruhen|Verben
+웃다|lachen|Verben
+기다리다|warten|Verben`;
+const words=raw.split('\n').map((s,id)=>{const [ko,de,category]=s.split('|');return{id,ko,de,category}});
+const $=id=>document.getElementById(id),app=$('app');
+const shuffle=a=>{let b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
+const escape=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const ROUND=10;
+let queue=[],at=0,options=[],popped=new Set(),first=true,score=0,streak=0,peak=0,missed=[],calm=false,locked=false,nextTimer=null,feedback='',feedbackKind='',screen='home',previousIds=new Set();
+let best=0;try{best=Math.max(0,Math.min(10,Number(localStorage.getItem('korean-balloon-best-v1'))||0))}catch{}
+function stop(){if(nextTimer!==null){clearTimeout(nextTimer);nextTimer=null}}
+function setCalm(v){calm=v;let pf=$('playfield');if(pf)pf.classList.toggle('calm',calm)}
+function home(){stop();screen='home';locked=true;app.innerHTML='<section class="hero"><div class="hero-copy"><div class="eyebrow">Koreanisch · Wortschatz</div><h1>Finde den richtigen Ballon!</h1><p>Du siehst ein Wort auf Deutsch. Tippe auf den Ballon mit der passenden koreanischen Übersetzung und lass ihn platzen.</p><div class="hero-actions"><button class="btn primary" id="start">Spielen</button><label class="switch"><input type="checkbox" id="calm" '+(calm?'checked':'')+'> Ballons ohne Bewegung</label></div></div><div class="hero-art" aria-hidden="true"><div class="mini-balloon" lang="ko">사과</div><div class="mini-balloon" lang="ko">우유</div><div class="mini-balloon" lang="ko">학교</div></div></section><div class="details"><div class="detail"><strong>100</strong><span>einfache Wörter</span></div><div class="detail"><strong>10</strong><span>Aufgaben pro Runde</span></div><div class="detail"><strong>'+best+'/10</strong><span>Dein Rekord</span></div></div>';$('start').onclick=start;$('calm').onchange=e=>setCalm(e.target.checked)}
+function drawDistractors(target){let same=shuffle(words.filter(x=>x.id!==target.id&&x.category===target.category));let other=shuffle(words.filter(x=>x.id!==target.id&&x.category!==target.category));return shuffle([target,...same.slice(0,2),...other.slice(0,3-Math.min(2,same.length))])}
+function start(){stop();screen='play';let fresh=shuffle(words.filter(w=>!previousIds.has(w.id)));if(fresh.length<ROUND)fresh=shuffle(words);queue=fresh.slice(0,ROUND);previousIds=new Set(queue.map(w=>w.id));at=0;score=0;streak=0;peak=0;missed=[];newQuestion(true)}
+function newQuestion(scroll=false){let q=queue[at];options=drawDistractors(q);popped=new Set();first=true;locked=false;feedback='Tippe auf den richtigen Ballon.';feedbackKind='';render(scroll)}
+function render(scroll=false){const q=queue[at];app.innerHTML='<div class="gametop"><span class="stat">Aufgabe <b>'+(at+1)+'/'+ROUND+'</b></span><span class="stat">Punkte <b>'+score*10+'</b></span><span class="stat">Serie <b>'+streak+'</b></span></div><div class="progress" role="progressbar" aria-label="Fortschritt" aria-valuemin="0" aria-valuemax="'+ROUND+'" aria-valuenow="'+at+'"><span style="width:'+at/ROUND*100+'%"></span></div><div class="prompt"><p>Welches koreanische Wort bedeutet …?</p><h2>'+escape(q.de)+'</h2></div><div id="playfield" class="playfield '+(calm?'calm':'')+'"><div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div><div class="hill h1"></div><div class="hill h2"></div>'+options.map((o,i)=>'<button class="balloon '+(popped.has(o.id)?'gone':'')+'" data-id="'+o.id+'" data-col="'+i+'" '+(popped.has(o.id)||locked?'disabled':'')+' aria-label="'+escape(o.ko)+'"><span class="shape"><span class="word" lang="ko">'+escape(o.ko)+'</span></span></button>').join('')+'</div><div class="feedback '+feedbackKind+'" id="feedback" role="status" aria-live="polite">'+escape(feedback)+'</div><div class="bottomline"><button class="btn secondary" id="menu">Menü</button><label class="switch"><input type="checkbox" id="motion" '+(calm?'checked':'')+'> Ballons ohne Bewegung</label></div>';
+app.querySelectorAll('.balloon').forEach(b=>b.onclick=()=>hit(Number(b.dataset.id)));$('menu').onclick=()=>{if(confirm('Möchtest du die Runde beenden?'))home()};$('motion').onchange=e=>setCalm(e.target.checked);if(scroll)window.scrollTo(0,0)}
+function hit(id){if(screen!=='play'||locked||popped.has(id)||!options.some(o=>o.id===id))return;const target=queue[at],picked=options.find(o=>o.id===id);popped.add(id);let b=app.querySelector('[data-id="'+id+'"]');if(b){b.disabled=true;b.classList.add('gone')}
+if(id===target.id){locked=true;if(first){score++;streak++;peak=Math.max(streak,peak);feedback='Richtig! '+target.ko+' = '+target.de+' · +10 Punkte'}else{feedback='Geschafft! '+target.ko+' = '+target.de}feedbackKind='good';app.querySelectorAll('.balloon').forEach(x=>x.disabled=true);$('feedback').textContent=feedback;$('feedback').className='feedback good';let pts=app.querySelectorAll('.stat b');if(pts.length===3){pts[1].textContent=score*10;pts[2].textContent=streak}nextTimer=setTimeout(advance,1000)}
+else{if(first){missed.push(target);first=false;streak=0}feedback='Nicht ganz! '+picked.ko+' bedeutet '+picked.de+'. Versuche es noch einmal.';feedbackKind='bad';$('feedback').textContent=feedback;$('feedback').className='feedback bad';let pts=app.querySelectorAll('.stat b');if(pts.length===3)pts[2].textContent=0;const next=app.querySelector('.balloon:not([disabled])');if(next&&document.activeElement===b)next.focus({preventScroll:true})}}
+function advance(){stop();if(screen!=='play'||!locked)return;at++;if(at===ROUND)results();else newQuestion()}
+function results(){screen='result';stop();if(score>best){best=score;try{localStorage.setItem('korean-balloon-best-v1',String(best))}catch{}}app.innerHTML='<section class="result"><div class="eyebrow">Dein Ergebnis</div><h1>'+(score===ROUND?'Perfekt!':'Gut gespielt!')+'</h1><div class="score">'+score*10+' / 100</div><p>'+score+' von '+ROUND+' Wörtern beim ersten Versuch richtig.</p><div class="details"><div class="detail"><strong>'+score+'/10</strong><span>Erster Versuch</span></div><div class="detail"><strong>'+peak+'</strong><span>Längste Serie</span></div><div class="detail"><strong>'+best+'/10</strong><span>Dein Rekord</span></div></div>'+(missed.length?'<div class="review"><h2>Diese Wörter kannst du noch üben</h2><div class="review-list">'+missed.map(w=>'<div class="review-item"><b lang="ko">'+escape(w.ko)+'</b><small>'+escape(w.de)+'</small></div>').join('')+'</div></div>':'<div class="review">Alle Wörter auf Anhieb richtig!</div>')+'<div class="actions"><button class="btn primary" id="again">Neue Runde</button><button class="btn secondary" id="home">Menü</button></div></section>';$('again').onclick=start;$('home').onclick=home;window.scrollTo(0,0)}
+home();
+</script>
+</body></html>
